@@ -1,0 +1,20 @@
+{
+  "name": "flox",
+  "package": "flox",
+  "version": "1.0.0",
+  "title": "مكتبة flox — مكتبة flox للغة APL للغة APL",
+  "description": "مكتبة flox للغة APL. كلمات عربية للغة APL تلف حزمة flox.",
+  "entry": "flox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flox"
+}
